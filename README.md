@@ -1,116 +1,64 @@
-# 👋 Hi, I'm Abdullah Malik
-
-[![A2AS Certified](https://img.shields.io/badge/A2AS-Certified-brightgreen)](https://a2as.org/certified/agents/abdullahmalik17/deep-research-agent)
-
-**AI Automation Engineer & Agentic AI Specialist**
-
-I build intelligent, production-focused applications that combine modern web engineering with autonomous AI systems.
-
-🔗 **Portfolio:** [portfolio-ai-assistant-of-malik.vercel.app](https://portfolio-ai-assistant-of-malik.vercel.app/)
-
+# 👋 Hi, I'm Abdullah Malik (Muhammad Abdullah Athar)
+ 
+<p align="center">
+  <img src="https://portfolio-ai-assistant-of-malik.vercel.app/profile.jpg" alt="Abdullah Malik" width="130" style="border-radius: 50%; box-shadow: 0 8px 16px rgba(0,0,0,0.3);" />
+</p>
+<p align="center">
+  <b>Agentic AI Systems Engineer • BS Data Science @ Islamia University of Bahawalpur (IUB)</b><br>
+  <i>Building high-autonomy Digital Employees (Digital FTEs), lightweight Go edge runtimes, and MCP tooling.</i>
+</p>
+<p align="center">
+  <a href="https://portfolio-ai-assistant-of-malik.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Demo-06b6d4?style=flat-square&logo=vercel" alt="Portfolio" /></a>
+  <a href="https://portfolio-ai-assistant-of-malik.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-Interactive_&_PDF-6366f1?style=flat-square&logo=read-the-docs" alt="Resume" /></a>
+  <a href="https://github.com/AbdullahMalik17"><img src="https://img.shields.io/badge/GitHub-Starstruck_Bronze-f59e0b?style=flat-square&logo=github" alt="Starstruck" /></a>
+  <a href="https://mcpmarket.com/ko/server/malikclaw"><img src="https://img.shields.io/badge/MCP_Market-Listed-8b5cf6?style=flat-square" alt="MCP Market" /></a>
+</p>
 ---
-
-## 🚀 About Me
-
-I started my coding journey in 2023 and quickly moved from basic web projects to full-stack development with TypeScript and Next.js. Between 2024 and 2025, I specialized in Agentic AI through Panaversity using OpenAI SDKs, Python, and n8n, and now I’m expanding into enterprise AI systems with Docker, Kubernetes, and OpenAI Agent Kit.
-
-I focus on building practical AI systems that are fast, privacy-aware, and deployable even on constrained hardware.
-
-> _"Building the future of AI, one line of code at a time."_
-
+ 
+## ⚡ Profile
+ 
+- 🎓 **Education** — BS Data Science, Islamia University of Bahawalpur (IUB), 2025–present
+- 📜 **Specializations** — Agentic AI Systems (Panaversity) · Cloud Native AI (PIAIC)
+- 🏆 **GitHub Honors**
+  - ⭐ **Starstruck (Bronze)** — for MalikClaw crossing 16+ stars
+  - 🦈 **Pull Shark** — high-velocity merged PRs across two hackathon open-source initiatives
+  - 👥 **Pair Extraordinaire** — AI pair-programming with Claude
+- 💡 **Focus** — production-grade Digital FTEs, sub-second compiled edge runtimes in Go, and Model Context Protocol (MCP) ecosystems
 ---
-
-## 🧠 What I Specialize In
-
-- **Agentic AI Systems** (autonomous workflows, multi-tool agents, digital employee concepts)
-- **AI-Powered Products** (chatbots, dashboards, copilots, customer support automation)
-- **Full-Stack Development** (Next.js, React, TypeScript, Python APIs)
-- **Workflow Automation** (n8n and tool-integrated AI pipelines)
-- **Developer Productivity & Quality** (clean architecture, maintainable code, rapid iteration)
-- **Edge AI Deployments** (ultra-light, privacy-first assistants for low-cost devices)
-
+ 
+## 🌟 Flagship Projects
+ 
+| Project | Stack | Highlights |
+|---|---|---|
+| 🦀 [**MalikClaw**](https://github.com/AbdullahMalik17/malikclaw) | Go • React • MCP • ADB | Edge runtime (<10 MB RAM, <1s boot) · Urdu-first RTL NLP · Android ADB automation · listed on MCP Market · 16+ stars |
+| 🤖 [**Digital FTE — Abdullah Junior**](https://github.com/AbdullahMalik17/Digital-FTE) | Python • FastAPI • Claude • MCP | Autonomous 24/7 digital employee · dual-agent architecture (Cloud Sentry + Local Executive) · strict credential isolation · WhatsApp & Odoo automation |
+| 💬 [**Customer Success FTE**](https://github.com/AbdullahMalik17/Hacathan_5) | FastAPI • pgvector • Kafka | Enterprise support agent across email, WhatsApp & web · 1536-dim vector similarity search · async Kafka event bus with DLQ resilience |
+| ⚡ [**Portfolio AI Assistant**](https://github.com/AbdullahMalik17/portfolio_ai_assistant_of_malik) | Next.js 15 • OpenRouter • Tailwind | Streaming assistant with browser tool calling · Schema.org JSON-LD · printable, ATS-friendly web resume |
+ 
 ---
-
+ 
 ## 🛠️ Tech Stack
-
-### Languages
-Python • TypeScript • JavaScript • HTML5 • CSS3 • Go
-
-### Frontend
-React • Next.js • Tailwind CSS
-
-### Backend
-FastAPI • Node.js • PostgreSQL • Supabase
-
-### AI / Automation
-OpenAI Agent SDK • OpenAI Agent Kit • Langfuse • n8n • MCP Servers • Chainlit
-
-### Tools
-Git • Docker • VS Code • Cursor • Claude Code • Gemini CLI • Figma • ADB
-
+ 
+**Languages** — Go · Python (AsyncIO) · TypeScript · JavaScript · SQL · R
+**AI & Protocols** — Model Context Protocol (MCP) · OpenAI Agents SDK · LangChain · RAG
+**Data & Vector Stores** — pgvector · PostgreSQL · Apache Kafka · ChromaDB · Pinecone · Pandas · NumPy
+**Cloud & Infra** — Docker · Kubernetes · FastAPI · Next.js 15 · Vercel · Fly.io · CI/CD
+**Governance** — credential isolation · Android ADB automation
+ 
 ---
-
-## 🌟 Featured Work
-
-### 🤖 Digital FTE – Abdullah Junior
-A high-autonomy AI agent designed as a 24/7 digital employee for personal and business task management.
-
-### 💬 Customer Success Digital FTE
-An AI-powered support agent for Email, WhatsApp, and Web channels with smart routing and escalation.
-
-### 🦀 MalikClaw
-An ultra-lightweight, privacy-focused, Urdu-first AI assistant designed for low-cost edge hardware and Android devices.
-
-### 🎙️ Voice Assistant Agent
-A privacy-first voice assistant with wake-word detection, memory, and autonomous local actions.
-
-### 💻 AI Code Assistant
-A multi-model coding assistant for generating, debugging, and optimizing code.
-
-### 🌐 Portfolio Website
-A modern, responsive developer portfolio built with Next.js + TypeScript + Tailwind.
-
-➡️ See all projects on my portfolio:  
-[**View Projects**](https://portfolio-ai-assistant-of-malik.vercel.app/#projects)
-
----
-
-## 🔌 MCP Server Spotlight
-
-### MalikClaw on MCP Market
-- **Listing:** [mcpmarket.com/server/malikclaw](https://mcpmarket.com/server/malikclaw)
-- **Creator:** [AbdullahMalik17](https://github.com/AbdullahMalik17)
-- **Positioning:** Ultra-lightweight, privacy-focused personal AI assistant with Urdu-first support.
-- **Notable capabilities:**
-  - Runs on minimal hardware with a very small memory footprint
-  - Mobile device control through ADB actions
-  - Bilingual onboarding and RTL-friendly UX
-  - Designed for local-first, privacy-focused usage
-- **Typical use cases:**
-  - Converting low-cost SBCs into personal AI assistants
-  - Repurposing older Android phones into AI companions
-  - Deploying AI agents in resource-constrained environments
-
----
-
+ 
 ## 📊 GitHub Stats
-
-![Abdullah's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbdullahMalik17&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahMalik17&layout=compact&theme=radical)
-
+ 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AbdullahMalik17&show_icons=true&theme=radical&hide_border=true&bg_color=020617&title_color=06b6d4&text_color=94a3b8&icon_color=6366f1" width="48%" alt="Abdullah's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahMalik17&layout=compact&theme=radical&hide_border=true&bg_color=020617&title_color=06b6d4&text_color=94a3b8" width="48%" alt="Top Languages" />
+</p>
 ---
-
-## 📫 Connect With Me
-
-- **LinkedIn:** [muhammad-abdullah-athar](https://www.linkedin.com/in/muhammad-abdullah-athar)
-- **Email:** [muhammadabdullah51700@gmail.com](mailto:muhammadabdullah51700@gmail.com)
-- **Portfolio:** [portfolio-ai-assistant-of-malik.vercel.app](https://portfolio-ai-assistant-of-malik.vercel.app/)
-
----
-
-## 🔍 Current Focus
-
-- Building enterprise-ready AI agents
-- Deepening cloud-native AI deployment skills
-- Contributing to open-source AI tooling
-- Scaling practical Edge AI for real-world users
+ 
+## 📫 Connect
+ 
+- 💼 **LinkedIn** — [in/muhammad-abdullah-athar](https://www.linkedin.com/in/muhammad-abdullah-athar)
+- 📧 **Email** — [muhammadabdullah51700@gmail.com](mailto:muhammadabdullah51700@gmail.com)
+- 🌐 **Portfolio** — [portfolio-ai-assistant-of-malik.vercel.app](https://portfolio-ai-assistant-of-malik.vercel.app/)
+- 📄 **Resume** — [portfolio-ai-assistant-of-malik.vercel.app/resume](https://portfolio-ai-assistant-of-malik.vercel.app/resume)
+ 
