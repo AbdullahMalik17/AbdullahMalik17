@@ -8,21 +8,22 @@
   <i>Building high-autonomy Digital Employees (Digital FTEs), lightweight Go edge runtimes, and MCP tooling.</i>
 </p>
 <p align="center">
-  <a href="https://portfolio-ai-assistant-of-malik.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Demo-06b6d4?style=flat-square&logo=vercel" alt="Portfolio" /></a>
-  <a href="https://portfolio-ai-assistant-of-malik.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-Interactive_&_PDF-6366f1?style=flat-square&logo=read-the-docs" alt="Resume" /></a>
-  <a href="https://github.com/AbdullahMalik17"><img src="https://img.shields.io/badge/GitHub-Starstruck_Bronze-f59e0b?style=flat-square&logo=github" alt="Starstruck" /></a>
-  <a href="https://mcpmarket.com/ko/server/malikclaw"><img src="https://img.shields.io/badge/MCP_Market-Listed-8b5cf6?style=flat-square" alt="MCP Market" /></a>
+  <a href="https://www.abdullahmalik17.me/"><img src="https://img.shields.io/badge/Portfolio-Live-06b6d4?style=flat-square&logo=vercel" alt="Portfolio" /></a>
+  <a href="https://www.npmjs.com/package/malikclaw"><img src="https://img.shields.io/badge/MalikClaw_Downloads-4%2C311%2B-10B981?style=flat-square&logo=npm&logoColor=white" alt="MalikClaw 4,311+ downloads" /></a>
+  <a href="https://inspect.software/software/AbdullahMalik17/malikclaw"><img src="https://img.shields.io/badge/inspect.software-93%2F100%20Exceptional%20Engineering%20Quality-2563EB?style=flat-square" alt="inspect.software 93/100 Exceptional Engineering Quality" /></a>
+  <a href="https://vettiq.ai/mcp/malikclaw/"><img src="https://img.shields.io/badge/VettIQ-5%2F100%20Risk%20%C2%B7%20Approved%20Safe-10B981?style=flat-square" alt="VettIQ 5/100 Risk, Approved Safe" /></a>
+  <a href="https://a2as.org/certified/agents/abdullahmalik17/deep-research-agent"><img src="https://img.shields.io/badge/A2AS_Certified-ed25519%20Behavior%20Certificate-8b5cf6?style=flat-square" alt="A2AS Certified ed25519 Behavior Certificate" /></a>
+  <a href="https://www.skillsdirectory.com/authors/abdullahmalik17"><img src="https://img.shields.io/badge/Skills_Directory-21%20Audited%20Skills%20%C2%B7%2020%20Grade%20A-10b981?style=flat-square&logo=claude&logoColor=white" alt="Skills Directory 21 audited skills, 20 Grade A" /></a>
 </p>
 ---
  
-## ⚡ Profile
+## ⚡ Profile & Honours
  
 - 🎓 **Education** — BS Data Science, Islamia University of Bahawalpur (IUB), 2025–present
 - 📜 **Specializations** — Agentic AI Systems (Panaversity) · Cloud Native AI (PIAIC)
-- 🏆 **GitHub Honors**
-  - ⭐ **Starstruck (Bronze)** — for MalikClaw crossing 16+ stars
-  - 🦈 **Pull Shark** — high-velocity merged PRs across two hackathon open-source initiatives
-  - 👥 **Pair Extraordinaire** — AI pair-programming with Claude
+- 🏆 **GitHub Honours** — **Starstruck (Bronze)** for [MalikClaw](https://github.com/AbdullahMalik17/malikclaw) reaching 22+ stars and 6 forks · **Pull Shark** · **Pair Extraordinaire**
+- 🥇 **Devpost Honours** — 4 Hackathon Achievement Badges, including *Authorized to Act: Auth0 for AI Agents* and *Generalist*
+- 🌍 **Global Skill Reach** — 21 audited skills on [Skills Directory](https://www.skillsdirectory.com/authors/abdullahmalik17) (20 Grade A) · 133 collected skills on [SkillsMP](https://skillsmp.com/creators/abdullahmalik17) · 63 on [skills.rest](https://skills.rest/) · 100+ files bundled in [majiayu000/claude-skill-registry](https://github.com/majiayu000/claude-skill-registry) (752+ stars)
 - 💡 **Focus** — production-grade Digital FTEs, sub-second compiled edge runtimes in Go, and Model Context Protocol (MCP) ecosystems
 ---
  
@@ -30,10 +31,11 @@
  
 | Project | Stack | Highlights |
 |---|---|---|
-| 🦀 [**MalikClaw**](https://github.com/AbdullahMalik17/malikclaw) | Go • React • MCP • ADB | Edge runtime (<10 MB RAM, <1s boot) · Urdu-first RTL NLP · Android ADB automation · listed on MCP Market · 16+ stars |
-| 🤖 [**Digital FTE — Abdullah Junior**](https://github.com/AbdullahMalik17/Digital-FTE) | Python • FastAPI • Claude • MCP | Autonomous 24/7 digital employee · dual-agent architecture (Cloud Sentry + Local Executive) · strict credential isolation · WhatsApp & Odoo automation |
-| 💬 [**Customer Success FTE**](https://github.com/AbdullahMalik17/Hacathan_5) | FastAPI • pgvector • Kafka | Enterprise support agent across email, WhatsApp & web · 1536-dim vector similarity search · async Kafka event bus with DLQ resilience |
-| ⚡ [**Portfolio AI Assistant**](https://github.com/AbdullahMalik17/portfolio_ai_assistant_of_malik) | Next.js 15 • OpenRouter • Tailwind | Streaming assistant with browser tool calling · Schema.org JSON-LD · printable, ATS-friendly web resume |
+| 🦅 [**MalikClaw (`v2.0.0`)**](https://github.com/AbdullahMalik17/malikclaw) | Pure Go • MCP • ADB | Edge runtime (`<10MB` RAM, `<0.8s` boot) · Urdu-first RTL · Android ADB · 21 channels · 4,311+ downloads · `#9` peak on MCP Market · 93/100 Engineering Quality |
+| 📘 [**Thomas' Calculus Interactive Guide**](https://thomas-calculus-book-calculus-guide.vercel.app/) | Calculus • SymPy 1.14.0 | 119 sections · 934 worked solutions · 65 MCQs machine-proved by SymPy CAS in CI |
+| 🤖 [**Digital FTE — Abdullah Junior**](https://github.com/AbdullahMalik17/Digital-FTE) | Python • FastAPI • Claude • MCP | Dual-agent 24/7 digital employee (`Cloud Sentry` + HMAC bus + `Local Executive`) · 12 stars · 5 forks |
+| 💬 [**Customer Success Digital FTE (`Hacathan_5`)**](https://github.com/AbdullahMalik17/Hacathan_5) | FastAPI • pgvector • Kafka | 1536-dim vector search · Kafka with DLQ · 117/117 tasks complete |
+| ⚡ [**Outstanding Skills (`outstanding-skills`)**](https://github.com/AbdullahMalik17/outstanding-skills) | Universal `SKILL.md` • Python • Node.js | 30 universal skill packages · 100+ deterministic scripts · `npx skills add AbdullahMalik17/outstanding-skills` |
  
 ---
  
